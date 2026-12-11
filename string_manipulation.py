@@ -1,3 +1,14 @@
+# Student Name: Jeffrey Almendarez
+# Course: CMP 131
+# Week: 12
+# Lab: 1
+# Assignment: String Manipulation
+# Date 12/11
+
+
+
+
+
 def main():
     # Displaying a program title
     print("=== String Manipulation Program ===\n")
